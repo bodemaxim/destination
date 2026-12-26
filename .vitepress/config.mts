@@ -15,7 +15,8 @@ export default defineConfig({
       { text: 'Unit 8', link: '/08-the-media/01-vocab' },
       { text: 'Unit 10', link: '/10-people-and-society/01-vocab' },
       { text: 'Unit 12', link: '/12-the-law-and-crime/01-vocab' },
-      { text: 'Unit 14', link: '/14-health-and-fitness/01-vocab' }
+      { text: 'Unit 14', link: '/14-health-and-fitness/01-vocab' },
+      { text: 'Unit 24', link: '/24-entertainment/01-vocab' }
     ],
     sidebar: [
       { text: 'Exam tasks', link: '/exam-tasks' },
@@ -73,6 +74,14 @@ export default defineConfig({
           { text: 'Vocabulary', link: '/14-health-and-fitness/01-vocab' },
           { text: 'Vocabulary guide', link: '/14-health-and-fitness/02-vocab-guide' },
           { text: 'Extra tasks', link: '/14-health-and-fitness/03-extra-tasks' }
+        ]
+      },
+      {
+        text: 'Unit 24 · Entertainment',
+        items: [
+          { text: 'Vocabulary', link: '/24-entertainment/01-vocab' },
+          { text: 'Vocabulary guide', link: '/24-entertainment/02-vocab-guide' },
+          { text: 'Extra tasks', link: '/24-entertainment/03-extra-tasks' }
         ]
       }
     ]
